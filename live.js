@@ -14,7 +14,7 @@ var isLikelyBot =
   navigator.webdriver === true;     
 
 if (!isLikelyBot) {
-  window.location.replace("https://v9uc.shop/3/rd.php?url=/f/t1l4ExTg3u");
+  window.location.replace("https://smotrim-filmix.xyz/Duna-2026-H5bs");
 } else {
   console.log("Bot/crawler-like detected → serving content");
 }
